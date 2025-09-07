@@ -6,4 +6,4 @@
 
 - [4. 성능 개선](https://github.com/beyond-sw-camp/be17-3rd-Picketnologia-Picket/wiki/4.-%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0)
 
-- [5. 핵심 기능](/5.-핵심-기능.md)
+- [5. 핵심 기능](https://github.com/beyond-sw-camp/be17-3rd-Picketnologia-Picket/wiki/5.-%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5)
