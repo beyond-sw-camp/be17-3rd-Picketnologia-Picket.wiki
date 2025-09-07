@@ -4,6 +4,6 @@
 
 - [3. 시스템 아키첵쳐](https://github.com/beyond-sw-camp/be17-3rd-Picketnologia-Picket/wiki/3.-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
-- [4. 성능 개선](/4.-성능개선.md)
+- [4. 성능 개선](https://github.com/beyond-sw-camp/be17-3rd-Picketnologia-Picket/wiki/4.-%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0)
 
 - [5. 핵심 기능](/5.-핵심-기능.md)
